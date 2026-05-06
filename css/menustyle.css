@@ -1,0 +1,56 @@
+/* menu style rules */
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 37.5rem;
+}
+
+h1 {
+    color: red;
+}
+
+h2 {
+    color: black;
+}
+
+a:link,
+a:visited {
+    color: red;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 5rem;
+    margin-bottom: 1.5rem;
+}
+
+/* menus-nav is hidden: */
+#menus-nav ul
+{
+    display: none;
+}
+
+/* menus-nav is visible: */
+#menus-nav.showMenusNav ul
+{
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+}
+
+.menu-items li h3 {
+    color: red;
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+address {
+    font-style: normal;
+}
+
+footer {
+    margin-top: 2rem;
+}
